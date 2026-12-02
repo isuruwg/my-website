@@ -9,7 +9,7 @@ license = "GNU AGPL V3"
 python = ">=3.12"
 Flask = ">=2.0.3"
 
-[tool.poetry.dev-dependencies]
+[tool.poetry.group.dev.dependencies]
 flake8 = ">=4.0.1"
 bandit = ">=1.7.4"
 safety = ">=2.2"
